@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>Survey</title></head>
+<body>
+  <label><input type="checkbox" value="Reading">Reading</label>
+  <label><input type="checkbox" value="Music">Music</label>
+  <label><input type="checkbox" value="Sports">Sports</label>
+  <p id="out"></p>
+
+  <script>
+    document.querySelectorAll("input[type=checkbox]").forEach(ch => ch.addEventListener("change", () => {
+      let selected = [...document.querySelectorAll("input[type=checkbox]:checked")].map(c => c.value);
+      document.getElementById("out").innerText = "Selected: " + selected.join(", ");
+    }));
+  </script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM BOX</title>
+</head>
+<body>
+
+     <h1 id="title">Dom Process</h1>
+    <button id="boom">Click</button>
+
+
+    <div id="maxs" style="background-color: yellow;height:100vh;display:flex;justify-content:center;align-items:center;margin-bottom:20px;">
+        <div id="box" style="background-color: black;color:white;padding:80px;height:100px;display:flex;justify-content:center;align-items:center">
+            <h1 id="heading">This is Box DOM Process</h1>
+        </div>
+    </div>
+    <div style="text-align:center;">
+    <button id="btn" style="padding:50px;background-color: cornflowerblue;border-radius:30px;" >Click</button>
+        </div>
+
+        <script>
+             const boxes = document.getElementById("box")
+             const button = document.getElementById("btn")
+             const heading = document.getElementById("heading")
+
+             button.addEventListener('click',()=>{
+                if(boxes.style.backgroundColor==='black'){
+                    boxes.style.background='red'
+                    boxes.style.color='black'
+                    heading.innerHTML = "This is change"
+                    
+                }else{
+                boxes.style.backgroundColor='black'
+                    boxes.style.color='white'
+                    
+                }
+
+             })
+
+
+             heading=document.getElementById("title")
+             press=document.getElementById("boom")
+
+             press.addEventListener('click',()=>{
+               if(heading.innerHTML==="Dom Process"){
+                    heading.innerHTML="THIS IS DOM"
+               }else{
+                heading.innerHTML=("Dom Process")
+               }
+             })
+
+
+             maxes=document.getElementById("maxs")
+             booms=document.getElementById("press")
+
+             booms.addEventListener('click',()=>{
+                if(maxes.style.backgroundColor==='yellow'){
+                    maxes.style.backgroundColor='blue'
+                }else{
+                    maxes.style.backgroundColor='yellow'
+                }
+             })
+        </script>
+</body>
+</html>
+
+
+
+  
+

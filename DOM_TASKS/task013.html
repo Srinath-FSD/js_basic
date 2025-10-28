@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>Country Flag</title></head>
+<body>
+  <select id="country">
+    <option value="">Select</option>
+    <option value="india">India</option>
+    <option value="usa">USA</option>
+  </select>
+  <img id="flag" width="100">
+
+  <script>
+    document.getElementById("country").addEventListener("change", (e) => {
+      if (e.target.value === "india") flag.src = "https://flagcdn.com/w320/in.png";
+      else if (e.target.value === "usa") flag.src = "https://flagcdn.com/w320/us.png";
+      else flag.src = "";
+    });
+  </script>
+</body>
+</html>

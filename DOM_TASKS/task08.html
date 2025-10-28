@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>Disable Button</title></head>
+<body>
+  <form>
+    <input id="name" placeholder="Name">
+    <input id="email" type="email" placeholder="Email">
+    <button id="submitBtn" disabled>Submit</button>
+  </form>
+
+  <script>
+    let fields = [document.getElementById("name"), document.getElementById("email")];
+    fields.forEach(f => f.addEventListener("input", () => {
+      document.getElementById("submitBtn").disabled = fields.some(x => x.value === "");
+    }));
+  </script>
+</body>
+</html>

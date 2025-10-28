@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Random Color</title>
+</head>
+<body>
+  <div id="colorBox" style="width:150px;height:150px;background:blue;"></div>
+  <button id="colorBtn">Change Color</button>
+
+  <script>
+    document.getElementById("colorBtn").addEventListener("click", () => {
+      let randomColor = "#" + Math.floor(Math.random() * 16777215).toString(16);
+      document.getElementById("colorBox").style.background = randomColor;
+    });
+  </script>
+</body>
+</html>

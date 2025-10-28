@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>Marks Calculator</title></head>
+<body>
+  <input id="m1" placeholder="Mark1">
+  <input id="m2" placeholder="Mark2">
+  <input id="m3" placeholder="Mark3">
+  <p id="res"></p>
+
+  <script>
+    document.querySelectorAll("input").forEach(inp => inp.addEventListener("input", () => {
+      let total = +m1.value + +m2.value + +m3.value;
+      let avg = total / 3;
+      res.innerText = "Total: " + total + " | Avg: " + avg;
+    }));
+  </script>
+</body>
+</html>

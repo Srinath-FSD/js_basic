@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Change Text</title>
+</head>
+<body>
+  <p id="text">Original Text</p>
+  <button id="btn">Click Me</button>
+
+  <script>
+    document.getElementById("btn").addEventListener("click", () => {
+      document.getElementById("text").innerText = "Text Changed to duplicate....!";
+    });
+  </script>
+</body>
+</html>

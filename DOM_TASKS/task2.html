@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Toggle Box</title>
+</head>
+<body>
+  <div id="box" style="width:100px;height:100px;background:red;"></div>
+  <button id="toggleBtn">Hide/Show</button>
+
+  <script>
+    document.getElementById("toggleBtn").addEventListener("click", () => {
+      let box = document.getElementById("box");
+      box.style.display = (box.style.display === "none") ? "block" : "none";
+    });
+  </script>
+</body>
+</html>

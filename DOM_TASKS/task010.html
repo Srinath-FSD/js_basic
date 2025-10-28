@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>Form to Table</title></head>
+<body>
+  <form id="form">
+    <input id="name" placeholder="Name">
+    <input id="email" type="email" placeholder="Email">
+    <button>Add</button>
+  </form>
+
+  <table border="1">
+    <tbody id="table"></tbody>
+  </table>
+
+  <script>
+    document.getElementById("form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      let row = `<tr><td>${name.value}</td><td>${email.value}</td></tr>`;
+      document.getElementById("table").innerHTML += row;
+    });
+  </script>
+</body>
+</html>

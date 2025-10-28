@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>Login Limit</title></head>
+<body>
+  <form id="login">
+    <input id="pass" type="password" placeholder="Password">
+    <button id="loginBtn">Login</button>
+  </form>
+  <p id="msg"></p>
+
+  <script>
+    let tries = 0;
+    document.getElementById("login").addEventListener("submit", (e) => {
+      e.preventDefault();
+      if (pass.value !== "1234") {
+        tries++;
+        msg.innerText = "Wrong password! Attempt " + tries;
+        if (tries >= 3) document.getElementById("loginBtn").disabled = true;
+      } else {
+        msg.innerText = "Login successful!";
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>Char Limit</title></head>
+<body>
+  <textarea id="txt" maxlength="100"></textarea>
+  <p id="remain">100 chars left</p>
+
+  <script>
+    document.getElementById("txt").addEventListener("input", (e) => {
+      let rem = 100 - e.target.value.length;
+      document.getElementById("remain").innerText = rem + " chars left";
+    });
+  </script>
+</body>
+</html>

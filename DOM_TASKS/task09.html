@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>Password Match</title></head>
+<body>
+  <form>
+    <input type="password" id="pass" placeholder="Password">
+    <input type="password" id="cpass" placeholder="Confirm Password">
+    <p id="msg" style="color:red"></p>
+  </form>
+
+  <script>
+    document.getElementById("cpass").addEventListener("input", () => {
+      let msg = document.getElementById("msg");
+      msg.innerText = (document.getElementById("pass").value !== document.getElementById("cpass").value)
+        ? "Passwords do not match!"
+        : "";
+    });
+  </script>
+</body>
+</html>

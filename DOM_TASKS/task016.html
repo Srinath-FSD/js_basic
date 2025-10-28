@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>Todo List</title></head>
+<body>
+  <input id="task" placeholder="New Task">
+  <button id="add">Add</button>
+  <ul id="list"></ul>
+
+  <script>
+    document.getElementById("add").addEventListener("click", () => {
+      let li = document.createElement("li");
+      li.innerText = document.getElementById("task").value;
+      document.getElementById("list").appendChild(li);
+    });
+  </script>
+</body>
+</html>

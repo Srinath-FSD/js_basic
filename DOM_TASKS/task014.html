@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>I Agree</title></head>
+<body>
+  <form>
+    <input type="checkbox" id="agree"> I Agree
+    <button id="btn" disabled>Submit</button>
+  </form>
+
+  <script>
+    document.getElementById("agree").addEventListener("change", (e) => {
+      document.getElementById("btn").disabled = !e.target.checked;
+    });
+  </script>
+</body>
+</html>

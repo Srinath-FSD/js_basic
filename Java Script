@@ -1,0 +1,875 @@
+Java Script
+
+1.What is javascript?
+  * Programming language for web and outside of the browser(node.js).
+  * javascript is a high level and interpreted(code excicuted line by line and  also called environment) and single thread dynamic programming language for web and server
+ * mostly it is used for web application static to dynamic of your project.
+ 
+
+ * we can use this js in html as internal amd external 
+ * functional process(math process)
+ * dom process
+
+ core concept:
+
+ 	variables 
+ 	data types: Premitive data type & non premitive data type
+ 	operators and expressions
+
+ 	control flow : if 
+ 				   else if  
+ 				   else 
+ 				   switch
+
+ 	loops
+ 	functinal 
+ 	object and arrays
+
+
+ 	advance concepts
+
+ 				ES6+ futures
+
+
+dom : document object module
+ 		root= document
+ 		selector
+ 		even handling 
+ 		even listeners
+ 		properties
+ 		
+helpful for future
+
+ 		closers
+ 		event loop
+ 		proto types & classes
+ 		array methods
+ 		error handlng
+ 		API
+ 		framework and libararies
+ 		angular & next.js(frameworks)
+
+
+
+Task 1:
+		what is js and wht where we use ?
+		what is variable decalaration?
+		what is inisialization?
+		what is data types ? whar are all the important data types?
+		
+
+
+18-09-2025
+
+Variable : Like a container box
+
+	* Variables are named like used to store the data which can be changes or accepted later.
+	* When you declare a name js's key wword - the browser engine and memory allocate the space or create the space. based on your memory data.
+	* we should not use kabab case in js 
+
+	
+	 key words:
+						var - undefined 
+						let - undefined
+						const - undefined
+
+						for particular cases iy may show reference error
+
+		ES : Egma script - version of the js
+					
+						es start es5
+						* var - it is old method so it cant be use maximum
+
+						es6+
+						* let 
+						* const
+
+	Variable name 
+
+				operator = assigning operator\
+
+
+
+				template illtrels
+
+
+
+
+
+
+
+	Data Types:
+		Primitive data types:
+
+				String
+				number or integer
+				boolean
+				null
+				undefind
+				bigint
+
+		Non Primitive data types:
+
+				array
+				object
+				array of the object
+				functions
+
+Variable keywords variable name = datatype
+
+string    : use "     "double cods"  or  'single codes'     "
+number    : 767 
+boolean   : true or false 
+null      : empty value 
+undefined : without initialiazaton is the undefined - like only declaraton part
+
+
+
+
+
+
+
+
+Printing statement : 
+								
+								consol.log(variable name)   use to
+								alert()        use to display outside of the screen
+								document.write() use to display in screen
+
+
+
+task :  10 var declaration
+				10 const declaration
+				10 let declaration
+
+in var or let while decalring in the same varibale name it always take last value
+
+
+
+
+task 1:
+
+				10 times
+				initial value 3 data types
+
+
+
+22-09-2025
+
+			conditions :
+
+			 					assingranous process is based on time process
+
+
+
+			if sytax:
+							 if (conditon){
+							 }
+
+
+
+falsy values:
+								false
+								none
+								null
+								0
+								-0
+								undefined
+
+truthy values:
+								every else is true
+								non zero numbers
+								non emty strings
+								even empty object and empty array
+								empty functions
+
+revision:
+			logical and assign and condition operators
+
+	what is if condition ?
+						if condition is used for decision making
+						if condition is true code inside if block runs
+						if condition is false it skips the block
+
+						
+
+23-092025
+			Loops:
+							for loop
+							while loop
+							do while loop
+
+			FOR LOOP:
+
+						what is for loop?
+									A loop use when the exact number of times you want to repeat is called for loop
+
+									Syntax: 
+												for(initialization; condition; increment/decrement){
+
+												}
+
+									example:
+												for(let a=0;a<5){
+
+												}
+
+
+			While loop:
+							When you dont know the exact the count but want to repeat until the condition became false.
+							conditions checks before entering loop
+
+							Syntax:
+
+									while(condition){
+											// code - statements
+											// increment / decrement
+									}
+
+			Do while loop:
+								Here body tuns atleast once if condition is false. It checks the condition end
+
+								Syntax:
+											do{
+											}while(condition);
+
+
+
+24-09-2025
+					
+
+Hoisting method:
+
+		TDZ - Temporal dead Zone
+
+			Definition: Hoisting is JavaScript’s behavior of moving variable and function declarations to the top of their scope before code execution.
+
+var Variables: Variables declared with var are hoisted and initialized with undefined, so they can be accessed before assignment.
+
+let and const Variables: These are hoisted but not initialized. Accessing them before declaration causes a ReferenceError.
+
+Function Declarations: Entire function declarations are hoisted, so they can be called before they appear in the code.
+
+Function Expressions: Only the variable is hoisted, not the assigned function. Calling it before assignment causes a TypeError.
+
+
+Non primityive datatypes:
+
+								array :
+												it stores a multiples elements in single variable
+												array takes the vale as indexing value 
+												index means - array stotres place
+												index value strats from 0
+												array [] - square bracket
+
+												Syntax:
+												//Single dimnesion array
+
+															let arr =[1,2,3,];
+															document.write(arr[2]);
+
+
+												// two dimension array
+
+
+														multi dimension array	[[][]]
+
+
+
+								object:  
+
+											it stores structured data types
+
+												object - {}
+												Syntax:
+
+
+
+															let obj = {name:"react",intro:"2017",subject:"js"};
+															document.write(obj);
+
+
+															to separate a particular key using below syantx
+
+															let obj = {name:"react",intro:"2017",subject:"js"};
+															document.write(obj.name);
+
+
+
+															for in - introduced in ES6+ 
+
+
+
+
+												object is a structured data. 
+												it is stored as key and value pack separeted by colon:
+												keys always should be in variable or like variables
+
+												there is object and nested object
+
+
+												 de structuring:
+
+								array of the object
+								functions
+
+
+							proto types:
+
+											a set of rules and regulations
+											Variable keywords variable name = datatype
+
+
+25-09-2025
+					
+					A function is block of reusable code that perform a specific task.
+					
+					The function is mainly using fo perform a simple task \
+					
+					No need to create a  new process everry time statically . Using function we perform dynamic process.
+
+					When you call the function it will perform a process.
+
+
+
+
+
+					document and log is only ofr print not to return
+
+					there are 3 types :
+
+											Normal function declaration - old
+
+											*Function Declaration -  ES1 to ES%
+
+											Syntax:
+
+														function function_name (paratameters){
+														 //code block
+														return value;
+														}
+
+
+														when ever you call function - that function perform the block 
+
+
+
+											ES6+ - Function expression 
+
+											*Arrow Function       - ES6
+
+											*Anonymous Function   - ES6
+
+
+
+				Function EXpression:
+
+				 									You can assign the variable to the function
+
+				 									storing a avariable is called expression
+
+
+				Arrow Expression:
+
+
+
+
+
+Task:
+ 1.type of functions
+
+ 				1. Function Declaration
+ex:
+function add(a, b) {
+return a + b;
+}
+console.log(add(5, 10)); // 15
+
+				2. Function Expression
+ex:
+
+	let add = function(a, b) {
+   return a + b;
+}
+console.log(add(5, 10)); // 15
+
+
+
+		3. Arrow Function
+ex:
+
+		3. Arrow Function
+
+
+
+
+ 2.difference of the functions
+
+
+ 			                                             1. Function Declaration
+
+Defined with function keyword and a name.
+
+Hoisted → You can call it before its definition.
+
+Has its own this.
+
+Can be used as a constructor with new.
+
+function greet() {
+   return "Hello!";
+}
+console.log(greet()); // Works even if called before definition
+
+                                                     2. Function Expression
+
+Function is stored in a variable.
+
+Not hoisted → You cannot call it before defining.
+
+Can be anonymous or named.
+
+Has its own this.
+
+Can be used as a constructor.
+let greet = function() {
+
+   return "Hello!";
+}
+console.log(greet()); // Works only after definition
+
+                                                         3. Arrow Function
+
+Short syntax using =>.
+
+Not hoisted → Must be defined before use.
+
+Does not have its own this (it uses parent scope’s this).
+
+Cannot be used as a constructor with new.
+
+Best for simple, small functions.
+
+let greet = () => "Hello!";
+console.log(greet());
+
+
+👉 So in short:
+
+Declaration = hoisted, traditional.
+
+Expression = flexible, but not hoisted.
+
+Arrow = short, modern, no this, not a constructor.
+
+
+
+ 3.difference between functions and declaration
+
+
+ Function (general meaning)
+
+            A function is just a block of code designed to perform a task.
+
+It can be created in different ways: declaration, expression, arrow, etc.
+
+Example:
+
+// Function in general
+let add = (a, b) => a + b;   // here function = arrow function
+
+Function Declaration (specific type)
+
+       A function declaration is one specific way of creating a function, using the function keyword with a name.
+
+Function declarations are hoisted (you can call them before they are defined).
+
+Example:
+
+// Function Declaration
+function add(a, b) {
+   return a + b;
+}
+console.log(add(5, 10));
+
+
+👉 In simple words:
+
+Function = Concept (a reusable block of code).
+
+Function Declaration = One method (syntax) to create a function.
+ 4.Arrow functions and normal function
+ 5.contructors in arrow in functions and key words
+ 6.why we need function in programming
+ 7.what is parameters and argument
+
+
+
+
+
+ parameter and argument
+
+
+
+
+ 26-09-2025
+
+ 				Array Function:
+
+ 						
+ 						* push: 
+ 								adding value at end of the element
+
+
+ 								const arr=[1,2,3,4,5];
+ 								console.log('original array',arr)
+
+ 								arr.push(2,3)
+ 								console.log("after push using",arr)
+
+						*pop: 
+ 								pop is used to remove the last array value
+
+ 								onee pop command remove one value in array
+
+ 								const arr=[1,2,3,4,5];
+ 								console.log('original array',arr)
+
+ 								arr.pop()
+ 								console.log("after pop using",arr)
+
+ 								arr.pop()
+ 								console.log("after pop using",arr)
+
+ 								give multiple pop command to remove multiple value
+
+ 						*unshift
+
+ 								adding value in front of the element
+
+ 								const arr=[1,2,3,4,5];
+ 								console.log('original array',arr)
+
+ 								arr.unshift(2,3)
+ 								console.log("after unshit using",arr)
+
+ 						*shift
+
+ 								it removes the front array value
+
+ 								const arr=[1,2,3,4,5];
+ 								console.log('original array',arr)
+
+ 								arr.shift()
+ 								console.log("after shit using",arr)
+
+ 						*includes:
+
+ 								it returs true or false value
+
+ 								const arr=[1,2,3,4,5];
+ 								console.log('original array',arr)
+
+ 								const arraynew = arr.includes(10)
+ 								console.log(arraynew)
+
+ 						*indexof:
+
+ 								it shows index value of array value 
+
+
+ 								const arr=[1,2,3,4,5];
+ 								console.log('original array',arr)
+
+ 								const ivalue = arr.indexof(4)
+ 								console.log(ivalue)
+
+
+ 						*slice:
+
+ 								it takes the values as well as index value and it shows the call values and remove the last value
+
+ 								const arr=[1,2,3,4,5];
+ 								console.log('original array',arr)
+
+ 								const name = arr.slice(2,4)
+ 								console.log(name)
+
+ 						
+ 						*splice :
+
+ 									it remove the value and as well as index value 
+ 									(ex):
+ 											if youn want remove(2,3)
+
+ 											main:1,2,3,4,5   remove(2,3)
+ 											it remove 3,4,5
+ 											it means it starts from 2nd value and from that number to 3 values
+
+
+ 									(ex):
+ 									now splice is (2,2,3)the third value in splice means it used to adding the value after the values removed
+
+ 									output: 1,1,5,3
+
+ 									here from 2 index value to next 2 values removed and then after it is adding 3 value as string 
+ 					
+
+ 								const arr=[1,2,3,4,5];
+ 								console.log('original array',arr)
+
+ 								const remove = arr.splice(2,4,5)
+ 								console.log(remove)
+ 								console.log(arr)
+
+ 								to display the added value you have to insert another print command of that the condition value added
+
+ 						*join:
+
+ 								converting array to string
+
+ 								const arr=[1,2,3,4,5];
+ 								console.log('original array',arr)
+
+ 								let words = arr.join("/")
+ 								console.log(words)
+
+ 						*reverse:
+
+ 								unordering the order value
+
+ 								const arr=[1,2,3,4,5];
+ 								console.log('original array',arr)
+
+ 								let reverse = arr.reverse()
+ 								console.log(reverse)
+
+
+ 						*sort: 
+
+ 								ascending and descending order
+
+
+ 								const arr=[1,2,3,4,5];
+ 								console.log('original array',arr)
+
+ 								let data = arr.sort((a,b)=>a-b "or" b-a)
+ 								console.log(data) 
+
+
+27-09-2025 
+
+
+			JS:
+
+				Variables - var, let, const
+
+			Declaration - variable key variable name - 5;
+
+			Initialization - variable key variable name = values
+
+
+29-09-2025
+
+			What is DOM: (Document Object Model)
+
+					html ah oru object ah convert pandra method
+
+					Bridge between frontend technologies and backend.
+
+					When webpage load browser creates a tree structure (Object Model Of All HTML Tags).
+
+					Each element like(div,h1 to h6,and more tags) Become a node in the tree.
+
+					While using js i can access and change these nodes dynamically.
+
+					DOM is not part of js but a browser of API which is js uses.
+
+					Root - Document 
+					Document Brings only main tags
+
+					Selectors Brings inside the main content   
+					Selector :
+
+			document.getElementById ("")             - It access you ID Process
+			document.getElementByClassName("")       - It acces your Class Name process					document.getElementByTagName("")         - It directly acceess your element
+			document.querySelector("#name or .name") - It access the first element
+			document.querySelectorAll("")            - It access the elemnt using selectors
+			document.createElement("")					  - It creates an new Element
+
+
+			Appending the tag
+						
+						document.body.appendchild(var name)
+
+			
+
+			Event Handling:
+
+						inline with function call - onxlick, onchange, onsubmit, onselect, onkeyup, onkeydown, onkeypress
+
+
+			Property:
+
+						.innerHTML = "value";
+						style.cssproperty = "value";
+						innerText = "";
+						document.write()
+						textContent = ""			
+
+
+
+			Event Listener:
+
+								(morden - methods new process)
+
+						addEventListener('',()=>{})
+						
+
+Task 1:
+
+		18 times - need to create a page - for selectors
+
+
+
+
+
+
+		INNER HTML: it means can give tags and element in this
+
+		functions
+		array
+		object
+		dom
+		array of object
+
+
+
+
+
+
+30-09-2025 :
+
+let and const will be in deadzone
+
+01-10-2025
+	
+		Image change
+		Form
+		Event change
+
+
+		event object ah convert panikum parameter
+
+
+
+
+		Prevent Default:
+							It is javascript method that stops the default behaviour of an a event form happening
+
+
+							should not be refresh
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+					
+
+
+
+
+
+
+
+
+												
+
+
+								         
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+											
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

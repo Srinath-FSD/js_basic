@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Image Hover</title>
+</head>
+<body>
+  <img id="myImg" src="https://via.placeholder.com/150">
+
+  <script>
+    const img = document.getElementById("myImg");
+    img.addEventListener("mouseover", () => {
+      img.src = "https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.pexels.com%2Fsearch%2Felephant%2F&psig=AOvVaw39qiPn91-y_f6-R0J2mGb7&ust=1759543172097000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCNCi5Z_3hpADFQAAAAAdAAAAABAU";
+    });
+    img.addEventListener("mouseout", () => {
+      img.src = "https://www.google.com/url?sa=i&url=https%3A%2F%2Fimages.panda.org%2F&psig=AOvVaw39qiPn91-y_f6-R0J2mGb7&ust=1759543172097000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCNCi5Z_3hpADFQAAAAAdAAAAABAe";
+    });
+  </script>
+</body>
+</html>

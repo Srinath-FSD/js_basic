@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>Live Preview</title></head>
+<body>
+  <input type="text" id="name" placeholder="Type your name">
+  <h2 id="preview"></h2>
+
+  <script>
+    document.getElementById("name").addEventListener("input", (e) => {
+      document.getElementById("preview").innerText = e.target.value;
+    });
+  </script>
+</body>
+</html>

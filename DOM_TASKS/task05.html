@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Counter</title>
+</head>
+<body>
+  <h2 id="count">0</h2>
+  <button id="plus">+</button>
+  <button id="minus">-</button>
+
+  <script>
+    let count = 0;
+    const countDisplay = document.getElementById("count");
+
+    document.getElementById("plus").addEventListener("click", () => {
+      count++;
+      countDisplay.innerText = count;
+    });
+
+    document.getElementById("minus").addEventListener("click", () => {
+      count--;
+      countDisplay.innerText = count;
+    });
+  </script>
+</body>
+</html>
